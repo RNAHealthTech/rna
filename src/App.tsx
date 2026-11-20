@@ -16,6 +16,7 @@ import HServiceTemplate from './pages/HServicesTemplate';
 import HTServices from './pages/HealthTechServices';
 import TypeformFlow from './components/utility/PackageBuilder';
 import NmcGuidelines from './pages/NmcGuidelines';
+import AiDiscovery from './pages/AiDiscovery';
 
 
 const useScrollToTop = () => {
@@ -43,6 +44,10 @@ const App: React.FC = () => {
           <Route path='/projects/:id' element={<ProjectDetailPage />} />
           <Route path='/package-builder' element={<TypeformFlow />} />
           <Route path='/services' element={<Services />} />
+          <Route path='/digital-ai' element={<AiDiscovery />} />
+          <Route path='/ai-discovery' element={<AiDiscovery />} />
+          <Route path='/chatgpt-business-presence' element={<AiDiscovery />} />
+          <Route path='/ai-discovery-services' element={<AiDiscovery />} />
           <Route path='/nmc-guidelines' element={<NmcGuidelines />} />
           <Route path='/contact' element={<Contact />} />
         </Routes>

@@ -10,7 +10,8 @@ import AnimatedText from "../components/utility/AnimatedText";
 import { DesktopImageCarousel, ResponsiveImageCarousel } from "../components/utility/ImageCarousel";
 import TestimonialsSection from "../components/utility/TestimonialsSection";
 import { Helmet } from "react-helmet";
-import { ShieldCheck, CheckCircle2, XCircle, FileText, ArrowRight } from "lucide-react";
+import { ShieldCheck, CheckCircle2, XCircle, FileText, ArrowRight, Bot, Sparkles, Cpu, TrendingUp } from "lucide-react";
+import AppointmentModal from "../components/utility/AppointmentModal";
 // import TypeformFlow from "../components/utility/PackageBuilder";
 
 interface Gif {
@@ -205,6 +206,7 @@ const Home: React.FC = () => {
 
     const initialCards = useRef(texts2);
     const [lastInteraction, setLastInteraction] = useState(Date.now());
+    const [isAiModalOpen, setIsAiModalOpen] = useState(false);
     console.log(lastInteraction);
     const cardRefs = useRef<any[]>([]);
 
@@ -605,6 +607,227 @@ const Home: React.FC = () => {
                     </motion.div>
                 </motion.section>
 
+                {/* Digital AI & ChatGPT Business Presence Section */}
+                <motion.section
+                    id="digital-ai"
+                    className="py-16 lg:py-24 max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8"
+                    initial={{ opacity: 0, y: 50 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: false, amount: 0.2 }}
+                    transition={{ duration: 0.6, ease: "easeOut" }}
+                >
+                    <div className="bg-gradient-to-br from-purple/10 via-white to-lavender/30 border border-purple/20 rounded-[30px] p-6 sm:p-10 lg:p-14 shadow-xl relative overflow-hidden">
+                        {/* Decorative background glow */}
+                        <div className="absolute top-0 right-0 w-96 h-96 bg-purple/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+                        <div className="absolute bottom-0 left-0 w-80 h-80 bg-lavender/40 rounded-full blur-3xl pointer-events-none -ml-20 -mb-20" />
+
+                        {/* Top Badge & Header */}
+                        <div className="text-center max-w-3xl mx-auto mb-12 relative z-10">
+                            <div className="inline-flex items-center space-x-2 bg-purple/10 border border-purple/20 px-4 py-1.5 rounded-full text-purple font-semibold text-xs sm:text-sm mb-4">
+                                <Sparkles className="w-4 h-4 text-purple" />
+                                <span>Latest Offering • Digital AI Frontier</span>
+                            </div>
+
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-fraunces-slab text-gray-900 mb-4 leading-tight">
+                                GOOGLE SEARCH WAS THE BEGINNING. <br className="hidden sm:inline" />
+                                <span className="text-purple">AI DISCOVERY IS THE NEXT FRONTIER.</span>
+                            </h2>
+
+                            <p className="text-base sm:text-lg text-gray-600 font-work-sans-slab leading-relaxed max-w-2xl mx-auto">
+                                Your next patient may find you on ChatGPT. Is your healthcare practice ready for AI-powered discovery?
+                            </p>
+                        </div>
+
+                        {/* 3 Core Services Grid */}
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10 mb-12">
+                            {/* 01. CHATGPT BUSINESS PRESENCE */}
+                            <div className="bg-white/90 backdrop-blur-sm border border-purple/15 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div className="flex items-center justify-between mb-4">
+                                        <div className="w-10 h-10 rounded-xl bg-purple/10 flex items-center justify-center text-purple">
+                                            <Bot className="w-5 h-5" />
+                                        </div>
+                                        <span className="text-2xl font-bold font-fraunces-slab text-purple/30">01</span>
+                                    </div>
+                                    <h3 className="text-lg font-bold font-fraunces-slab text-gray-900 mb-2">
+                                        CHATGPT BUSINESS PRESENCE
+                                    </h3>
+                                    <p className="text-xs sm:text-sm text-gray-600 font-work-sans-slab mb-4">
+                                        Help healthcare businesses establish and improve their business presence on ChatGPT and AI platforms.
+                                    </p>
+                                    <ul className="space-y-1.5 text-xs text-gray-700 font-work-sans-slab mb-6">
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Business listing discovery & eligibility assessment</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Business claiming & verification assistance</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Domain verification & profile optimisation</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Logo, cover image & setup report</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <button
+                                    onClick={() => setIsAiModalOpen(true)}
+                                    className="w-full bg-purple/10 hover:bg-purple text-purple hover:text-white font-semibold py-2.5 px-4 rounded-xl text-xs transition-colors flex items-center justify-center space-x-1"
+                                >
+                                    <span>Enquire for ChatGPT Presence</span>
+                                    <ArrowRight className="w-3.5 h-3.5" />
+                                </button>
+                            </div>
+
+                            {/* 02. AI DISCOVERY OPTIMISATION */}
+                            <div className="bg-white/90 backdrop-blur-sm border border-purple/15 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div className="flex items-center justify-between mb-4">
+                                        <div className="w-10 h-10 rounded-xl bg-purple/10 flex items-center justify-center text-purple">
+                                            <Cpu className="w-5 h-5" />
+                                        </div>
+                                        <span className="text-2xl font-bold font-fraunces-slab text-purple/30">02</span>
+                                    </div>
+                                    <h3 className="text-lg font-bold font-fraunces-slab text-gray-900 mb-2">
+                                        AI DISCOVERY OPTIMISATION
+                                    </h3>
+                                    <p className="text-xs sm:text-sm text-gray-600 font-work-sans-slab mb-4">
+                                        Make healthcare websites and digital identities more AI-search ready.
+                                    </p>
+                                    <ul className="space-y-1.5 text-xs text-gray-700 font-work-sans-slab mb-6">
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>AI-readiness website audit</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Doctor & healthcare entity optimisation</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Structured data & schema implementation</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Patient-intent FAQs & indexing checks</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <button
+                                    onClick={() => setIsAiModalOpen(true)}
+                                    className="w-full bg-purple/10 hover:bg-purple text-purple hover:text-white font-semibold py-2.5 px-4 rounded-xl text-xs transition-colors flex items-center justify-center space-x-1"
+                                >
+                                    <span>Enquire for AI Optimisation</span>
+                                    <ArrowRight className="w-3.5 h-3.5" />
+                                </button>
+                            </div>
+
+                            {/* 03. RNA AI PRESENCE GROWTH */}
+                            <div className="bg-white/90 backdrop-blur-sm border border-purple/15 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div className="flex items-center justify-between mb-4">
+                                        <div className="w-10 h-10 rounded-xl bg-purple/10 flex items-center justify-center text-purple">
+                                            <TrendingUp className="w-5 h-5" />
+                                        </div>
+                                        <span className="text-2xl font-bold font-fraunces-slab text-purple/30">03</span>
+                                    </div>
+                                    <h3 className="text-lg font-bold font-fraunces-slab text-gray-900 mb-2">
+                                        RNA AI PRESENCE GROWTH
+                                    </h3>
+                                    <p className="text-xs sm:text-sm text-gray-600 font-work-sans-slab mb-4">
+                                        A comprehensive solution to establish and strengthen healthcare brands' AI-search presence.
+                                    </p>
+                                    <ul className="space-y-1.5 text-xs text-gray-700 font-work-sans-slab mb-6">
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>ChatGPT Business claiming assistance</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Doctor speciality & entity optimisation</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>Schema and structured data implementation</span>
+                                        </li>
+                                        <li className="flex items-start space-x-2">
+                                            <CheckCircle2 className="w-3.5 h-3.5 text-green-600 shrink-0 mt-0.5" />
+                                            <span>First-month optimisation & performance report</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <button
+                                    onClick={() => setIsAiModalOpen(true)}
+                                    className="w-full bg-purple/10 hover:bg-purple text-purple hover:text-white font-semibold py-2.5 px-4 rounded-xl text-xs transition-colors flex items-center justify-center space-x-1"
+                                >
+                                    <span>Enquire for Growth Suite</span>
+                                    <ArrowRight className="w-3.5 h-3.5" />
+                                </button>
+                            </div>
+                        </div>
+
+                        {/* Target Audience & Why RNA */}
+                        <div className="bg-purple/5 border border-purple/15 rounded-2xl p-6 sm:p-8 mb-10 relative z-10">
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+                                <div>
+                                    <span className="text-xs font-bold uppercase tracking-wider text-purple block mb-2">
+                                        Target Audience
+                                    </span>
+                                    <h4 className="text-lg sm:text-xl font-bold font-fraunces-slab text-gray-900 mb-3">
+                                        Engineered for Healthcare Leaders
+                                    </h4>
+                                    <div className="flex flex-wrap gap-2 text-xs font-medium text-gray-700">
+                                        <span className="bg-white border border-purple/20 px-3 py-1.5 rounded-full">Individual Doctors & Specialists</span>
+                                        <span className="bg-white border border-purple/20 px-3 py-1.5 rounded-full">Hospitals & Multispeciality Centres</span>
+                                        <span className="bg-white border border-purple/20 px-3 py-1.5 rounded-full">Clinics & Diagnostic Centres</span>
+                                        <span className="bg-white border border-purple/20 px-3 py-1.5 rounded-full">Healthcare Groups</span>
+                                        <span className="bg-white border border-purple/20 px-3 py-1.5 rounded-full">Medical & Wellness Brands</span>
+                                    </div>
+                                </div>
+
+                                <div className="border-t lg:border-t-0 lg:border-l border-purple/15 pt-6 lg:pt-0 lg:pl-6">
+                                    <span className="text-xs font-bold uppercase tracking-wider text-purple block mb-2">
+                                        Why RNA HealthTech?
+                                    </span>
+                                    <p className="text-xs sm:text-sm text-gray-700 leading-relaxed font-work-sans-slab">
+                                        We combine healthcare-focused digital marketing, high-performance websites, SEO, business profile management and emerging AI-search optimisation to strengthen your digital presence.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Call to Action Bar */}
+                        <div className="bg-gradient-to-r from-purple via-lightpurple to-purple text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 relative z-10 shadow-lg">
+                            <div>
+                                <h3 className="text-xl sm:text-2xl font-bold font-fraunces-slab mb-1">
+                                    Make Your Healthcare Brand Ready for Digital AI.
+                                </h3>
+                                <p className="text-xs sm:text-sm text-white/90 font-work-sans-slab">
+                                    Don't just build a website. Build a digital identity that is ready for the future of search.
+                                </p>
+                            </div>
+                            <div className="flex flex-wrap items-center gap-3 shrink-0">
+                                <button
+                                    onClick={() => setIsAiModalOpen(true)}
+                                    className="bg-white text-purple hover:bg-gray-100 font-bold px-6 py-2.5 rounded-[40px] text-sm shadow-md transition-all duration-300 hover:scale-105"
+                                >
+                                    Enquire Now
+                                </button>
+                                <button
+                                    onClick={() => navigate('/digital-ai')}
+                                    className="border border-white/80 hover:border-white text-white font-semibold px-5 py-2.5 rounded-[40px] text-sm transition-all duration-300"
+                                >
+                                    View Full Digital AI Services ↗
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </motion.section>
+
                 {/* NMC Guidelines Section */}
                 <motion.section
                     id="nmc-guidelines"
@@ -888,6 +1111,7 @@ const Home: React.FC = () => {
 
                 </motion.section>
             </main >
+            <AppointmentModal isOpen={isAiModalOpen} onClose={() => setIsAiModalOpen(false)} />
         </>
     )
 }

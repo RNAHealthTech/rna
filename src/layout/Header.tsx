@@ -16,7 +16,7 @@ const NavLink: React.FC<NavLinkProps> = ({ to, children, onClick }) => {
     return (
         <a
             href={to}
-            className={`block py-2 hover:text-foreground text-lg font-semibold
+            className={`block py-2 hover:text-foreground text-base lg:text-lg font-semibold whitespace-nowrap text-center
             ${isActive ? 'underline underline-offset-8 decoration-2'
                     : 'hover:underline hover:underline-offset-8 hover:decoration-2'}
                   transition-all duration-300`}
@@ -195,7 +195,7 @@ const Header: React.FC = () => {
             {isMenuOpen && (
                 <div className={`absolute top-full left-0 w-full shadow-xl border-t border-white/10 ${isScrolled ? 'bg-white text-black border-gray-200' : 'bg-purple text-white'}`}>
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
-                        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 lg:gap-4 items-center">
+                        <div className="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:items-center lg:justify-between gap-4 lg:gap-8 w-full">
                             <NavLink
                                 to="/"
                                 onClick={(e) => { e.preventDefault(); navigate('/'); setIsMenuOpen(false); }}
@@ -215,8 +215,8 @@ const Header: React.FC = () => {
                                 Our Work & Projects
                             </NavLink>
                             <NavLink
-                                to="/services"
-                                onClick={(e) => { e.preventDefault(); navigate('/services'); setIsMenuOpen(false); }}
+                                to="/digital-ai"
+                                onClick={(e) => { e.preventDefault(); navigate('/digital-ai'); setIsMenuOpen(false); }}
                             >
                                 Digital AI
                             </NavLink>
