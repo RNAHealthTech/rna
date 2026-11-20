@@ -1,120 +1,127 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaEnvelope, FaPhoneAlt } from "react-icons/fa";
-import { motion } from 'framer-motion'
+import { motion } from 'framer-motion';
 import { XIcon, LinkedinIcon, FacebookIcon } from "../components/icons";
 import { FaLocationArrow } from 'react-icons/fa6';
 import AnimatedLogo from '../components/utility/AnimatedLogo';
 
-
 const FooterLink = ({ href, children }: { href: string, children: React.ReactNode }) => (
-  <Link to={href} className="hover:underline transition-all duration-300 text-white/80 hover:text-white">
+  <Link 
+    to={href} 
+    className="inline-block text-gray-300 hover:text-white hover:translate-x-1 transition-all duration-200 text-sm sm:text-base font-work-sans-slab"
+  >
     {children}
   </Link>
 );
 
-const SocialLink = ({ href, icon: Icon }: { href: string, icon: React.ElementType }) => (
-  <a href={href} target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
-    <Icon className="h-6 w-6" />
+const SocialLink = ({ href, icon: Icon, label }: { href: string, icon: React.ElementType, label: string }) => (
+  <a 
+    href={href} 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    aria-label={label}
+    className="w-10 h-10 rounded-full bg-white/10 hover:bg-purple text-white flex items-center justify-center transition-all duration-300 transform hover:scale-110 shadow-sm"
+  >
+    <Icon className="h-4 w-4" />
   </a>
 );
 
-
 const Footer: React.FC = () => {
-
-  const [isMobile, setIsMobile] = useState(false);
-  console.log(isMobile);
-
-  useEffect(() => {
-    const checkIfMobile = () => {
-      setIsMobile(window.innerWidth < 768); // Adjust this breakpoint as needed
-    };
-
-    checkIfMobile();
-    window.addEventListener('resize', checkIfMobile);
-
-    return () => window.removeEventListener('resize', checkIfMobile);
-    //eslint-disable-next-line
-  }, []);
-
   return (
-    <motion.footer className="w-full bg-gradient-to-l from-black/70 to-black grid-pattern text-white rounded-t-[3rem] shadow-2xl relative overflow-hidden">
-      <motion.div className="absolute inset-0 bg-grid-pattern opacity-10"></motion.div>
-      <motion.div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <footer className="w-full bg-gradient-to-b from-gray-950 via-black to-black text-white rounded-t-[2.5rem] shadow-2xl relative overflow-hidden font-work-sans-slab">
+      {/* Subtle background glow */}
+      <div className="absolute top-0 right-1/4 w-96 h-96 bg-purple/10 rounded-full blur-3xl pointer-events-none" />
+      
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         <motion.div
-          className="flex flex-col md:flex-row justify-between"
-          initial={{ opacity: 0, y: 50 }}
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 items-start"
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.3 }}
+          viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          {/* Column 1: About */}
-
-          <motion.div className="w-full md:w-1/4 mb-8 md:mb-0 flex flex-col items-start">
-            <AnimatedLogo color='#fff' />
-            <p className="text-sm md:text-lg text-white/80 mt-4 mb-6 max-w-xs">
-            We tailor strategies to manage your online reputation with the nuance and understanding it deserves.
+          {/* Column 1: Brand & About */}
+          <div className="lg:col-span-5 flex flex-col items-start">
+            <Link to="/" className="inline-block mb-5">
+              <AnimatedLogo color="#FFFFFF" className="w-48 sm:w-56 h-auto" />
+            </Link>
+            <p className="text-sm sm:text-base text-gray-300 font-work-sans-slab leading-relaxed max-w-sm mb-6">
+              We tailor strategies to manage your online reputation with the nuance and understanding it deserves.
             </p>
+            <div className="flex space-x-3">
+              <SocialLink href="https://linkedin.com" icon={LinkedinIcon} label="LinkedIn" />
+              <SocialLink href="https://facebook.com" icon={FacebookIcon} label="Facebook" />
+              <SocialLink href="https://twitter.com" icon={XIcon} label="X (Twitter)" />
+            </div>
+          </div>
 
+          {/* Column 2: Quick Links */}
+          <div className="lg:col-span-3">
+            <h3 className="text-base sm:text-lg font-bold font-fraunces-slab text-white mb-4 tracking-wide">
+              Quick Links
+            </h3>
+            <ul className="space-y-2.5">
+              <li><FooterLink href="/">Home</FooterLink></li>
+              <li><FooterLink href="/services">Services</FooterLink></li>
+              <li><FooterLink href="/digital-ai">Digital AI</FooterLink></li>
+              <li><FooterLink href="/nmc-guidelines">NMC Guidelines</FooterLink></li>
+              <li><FooterLink href="/about-us">About Us</FooterLink></li>
+              <li><FooterLink href="/contact">Contact</FooterLink></li>
+            </ul>
+          </div>
 
-            <motion.div className="flex space-x-4">
-              <SocialLink href="" icon={LinkedinIcon} />
-              <SocialLink href="" icon={FacebookIcon} />
-              <SocialLink href="" icon={XIcon} />
-            </motion.div>
+          {/* Column 3: Contact Details */}
+          <div className="lg:col-span-4">
+            <h3 className="text-base sm:text-lg font-bold font-fraunces-slab text-white mb-4 tracking-wide">
+              Contact Us
+            </h3>
+            <div className="space-y-3.5 text-sm sm:text-base text-gray-300 font-work-sans-slab">
+              <div className="flex items-center space-x-3">
+                <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-purple">
+                  <FaPhoneAlt className="h-3.5 w-3.5 text-white" />
+                </div>
+                <a href="tel:9311666193" className="hover:text-white transition-colors">
+                  +91 9311666193
+                </a>
+              </div>
 
-          </motion.div>
+              <div className="flex items-center space-x-3">
+                <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-purple">
+                  <FaPhoneAlt className="h-3.5 w-3.5 text-white" />
+                </div>
+                <a href="tel:9311666194" className="hover:text-white transition-colors">
+                  +91 9311666194
+                </a>
+              </div>
 
-          {/* Wrapper for Quick Links, Office Hours, and Contact Us */}
-          <motion.div className="w-full md:w-3/5 flex flex-col md:flex-row">
-            <motion.div className="flex flex-row md:flex-nowrap mb-8 md:mb-0">
-              {/* Column 2: Quick Links */}
+              <div className="flex items-center space-x-3">
+                <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-purple">
+                  <FaEnvelope className="h-3.5 w-3.5 text-white" />
+                </div>
+                <a href="mailto:contact@rnahealthtech.com" className="hover:text-white transition-colors">
+                  contact@rnahealthtech.com
+                </a>
+              </div>
 
-              <motion.div className="w-1/2 md:w-2/5 pr-2">
-                <h3 className="text-lg md:text-xl font-semibold mb-2 md:mb-4">Quick Links</h3>
-                <ul className="space-y-1 text-xl md:space-y-2">
-                  <li><FooterLink href="/">Home</FooterLink></li>
-                  <li><FooterLink href="/services">Services</FooterLink></li>
-                  <li><FooterLink href="/digital-ai">Digital AI</FooterLink></li>
-                  <li><FooterLink href="/nmc-guidelines">NMC Guidelines</FooterLink></li>
-                  <li><FooterLink href="/about-us">About Us</FooterLink></li>
-                  <li><FooterLink href="/contact">Contact</FooterLink></li>
-                </ul>
-              </motion.div>
-            </motion.div>
-
-
-
-           
-            <motion.div
-              className="w-full md:w-4/5 mt-8 md:mt-0"
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false, amount: 0.3 }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
-            >
-              <h3 className="text-lg md:text-xl font-semibold mb-2 md:mb-4">Contact</h3>
-              <motion.div className="space-y-1 md:space-y-2">
-                {[
-                  { icon: <FaPhoneAlt className="h-4 w-6 " href="tel:9911349570" />, content: "9311666193" }, //eslint-disable-line
-                  { icon: <FaPhoneAlt className="h-4 w-6 " href="tel:9599537559" />, content: "9311666194" }, 
-                  { icon: <FaEnvelope className="h-4 w-6" href="mailto:contact@rnahealthtech.com" />, content: "contact@rnahealthtech.com" },
-                  { icon: <FaLocationArrow className="h-4 w-6 " />, content: "Place L29 L34,First Floor, Connaught Place, New Delhi,India-110001" },
-                ].map((item, index) => (
-                  <p key={index} className="flex items-center space-x-2">
-                    <span className="material-icons text-lg">{item.icon}</span>
-                    <span className="text-md md:text-xl text-white/80">{item.content}</span>
-                  </p>
-                ))}
-              </motion.div>
-            </motion.div>
-          </motion.div>
+              <div className="flex items-start space-x-3 pt-1">
+                <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-purple mt-0.5">
+                  <FaLocationArrow className="h-3.5 w-3.5 text-white" />
+                </div>
+                <p className="text-gray-300 leading-snug">
+                  Place L29 L34, First Floor, Connaught Place, New Delhi, India - 110001
+                </p>
+              </div>
+            </div>
+          </div>
         </motion.div>
-        <motion.div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t text-center border-white/20 items-center gap-4">
-          <p className="text-md md:text-xl text-white/80">&copy; {new Date().getFullYear()} RNA HealthTech. All rights reserved.</p>
-        </motion.div>
-      </motion.div>
-    </motion.footer>
+
+        {/* Bottom Copyright */}
+        <div className="mt-12 lg:mt-16 pt-8 border-t border-white/10 text-center text-xs sm:text-sm text-gray-400 font-work-sans-slab">
+          <p>&copy; {new Date().getFullYear()} RNA HealthTech. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
   );
 };
 

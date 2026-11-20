@@ -221,12 +221,12 @@ const HTServices: React.FC = () => {
                                             section.scrollIntoView({ behavior: 'smooth' })
                                         }
                                     }}
-                                    className="bg-white text-purple px-8 py-4 rounded-lg font-semibold hover:bg-grey transition-colors duration-300 shadow-lg">
+                                    className="bg-white text-purple px-8 py-3.5 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300 shadow-md">
                                     Explore All Services
                                 </button>
                                 <button
                                     onClick={openModal}
-                                    className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition-colors duration-300">
+                                    className="border-2 border-white text-white px-8 py-3.5 rounded-full font-semibold hover:bg-white/10 transition-colors duration-300">
                                     Schedule Demo
                                 </button>
                             </div>
@@ -259,28 +259,28 @@ const HTServices: React.FC = () => {
                                     {getServicesByCategory(category).map((service) => {
                                         const IconComponent = iconMap[service.icon as keyof typeof iconMap] || Star;
                                         return (
-                                            <div key={service.id} className="group bg-white hover:bg-verylight border border-lavender rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
+                                            <div key={service.id} className="group bg-white hover:bg-verylight border border-purple/15 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
                                                 <div className="p-6">
                                                     {/* Service Header */}
                                                     <div className="flex items-center mb-4">
-                                                        <div className="bg-purple/10 group-hover:bg-purple/20 p-3 rounded-lg mr-4 transition-colors duration-300">
+                                                        <div className="bg-purple/10 group-hover:bg-purple/20 p-3 rounded-2xl mr-4 transition-colors duration-300">
                                                             <IconComponent className="h-8 w-8 text-purple" />
                                                         </div>
                                                         <div className="flex-1">
-                                                            <h3 className="text-xl font-bold font-pt-serif text-black group-hover:text-purple transition-colors duration-300 line-clamp-2">
+                                                            <h3 className="text-xl font-bold font-fraunces-slab text-gray-900 group-hover:text-purple transition-colors duration-300 line-clamp-2">
                                                                 {service.title}
                                                             </h3>
                                                         </div>
                                                     </div>
 
                                                     {/* Service Description */}
-                                                    <p className="text-black/70 text-sm leading-relaxed mb-6 line-clamp-3">
+                                                    <p className="text-gray-600 text-sm leading-relaxed mb-6 line-clamp-3">
                                                         {service.description}
                                                     </p>
 
                                                     {/* Key Features Preview */}
                                                     <div className="mb-6">
-                                                        <h4 className="font-semibold text-black mb-3 flex items-center text-sm">
+                                                        <h4 className="font-semibold text-gray-900 mb-3 flex items-center text-sm">
                                                             <Zap className="h-4 w-4 mr-2 text-purple" />
                                                             Key Features
                                                         </h4>
@@ -288,14 +288,14 @@ const HTServices: React.FC = () => {
                                                             {service.keyFeatures.slice(0, 3).map((feature, index) => (
                                                                 <li key={index} className="flex items-start text-xs">
                                                                     <CheckCircle className="h-4 w-4 text-purple mr-2 mt-0.5 flex-shrink-0" />
-                                                                    <span className="text-black/60 line-clamp-1">
+                                                                    <span className="text-gray-600 line-clamp-1">
                                                                         {feature.length > 60 ? feature.substring(0, 60) + '...' : feature}
                                                                     </span>
                                                                 </li>
                                                             ))}
                                                         </ul>
                                                         {service.keyFeatures.length > 3 && (
-                                                            <p className="text-xs text-purple mt-2">
+                                                            <p className="text-xs text-purple mt-2 font-medium">
                                                                 +{service.keyFeatures.length - 3} more features
                                                             </p>
                                                         )}
@@ -304,7 +304,7 @@ const HTServices: React.FC = () => {
                                                     {/* CTA Button */}
                                                     <Link
                                                         to={`/healthtech-services-best-healthtech-company-in-delhi-ncr/${service.slug}`}
-                                                        className="group/btn w-full bg-purple hover:bg-purple/90 text-white py-3 px-4 rounded-lg transition-colors duration-300 font-semibold text-center block"
+                                                        className="group/btn w-full bg-purple hover:bg-lightpurple text-white py-3 px-4 rounded-full transition-colors duration-300 font-semibold text-center block shadow-sm text-sm"
                                                     >
                                                         <span className="flex items-center justify-center">
                                                             Learn More
@@ -382,7 +382,7 @@ const HTServices: React.FC = () => {
                             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                                 <button
                                     onClick={openModal}
-                                    className="bg-white text-purple px-8 py-4 rounded-lg font-semibold hover:bg-grey transition-colors duration-300 shadow-lg">
+                                    className="bg-white text-purple px-8 py-3.5 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300 shadow-md">
                                     Book Free Call
                                 </button>
 

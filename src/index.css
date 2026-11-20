@@ -1,9 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Handjet:wght@100..900&display=swap');
-
-
 
 @tailwind base;
 @tailwind components;
@@ -11,11 +9,11 @@
 
 @layer base {
   :root {
-    --purple: 258 52% 56%;
+    --purple: 258 55% 54%;
     --lightpurple: 258 52% 85%;
-    --verylight: 258 52% 95%;
-    --lavender: 240 25% 84%;
-    --grey: 0 0% 96%;
+    --verylight: 258 50% 97%;
+    --lavender: 245 40% 88%;
+    --grey: 240 10% 96%;
     --white: 0 0% 100%;
     --black: 0 0% 0%;
   }
@@ -25,47 +23,79 @@
   }
 
   body {
-    @apply m-0 font-pt-serif-regular font-fraunces-slab font-work-sans-slab antialiased overflow-x-hidden;
+    @apply m-0 font-work-sans-slab antialiased text-gray-800 bg-white overflow-x-hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
-  @layer components {
-    .shadow-text {
-      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-    }
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background-color: hsla(258, 55%, 54%, 0.2);
+    color: hsl(258, 55%, 54%);
+  }
+}
+
+@layer components {
+  .shadow-text {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Design System Standardized Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-purple hover:bg-lightpurple text-white font-semibold py-3 px-6 sm:px-8 rounded-full shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 text-sm sm:text-base;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center border-2 border-purple text-purple hover:bg-purple hover:text-white font-semibold py-3 px-6 sm:px-8 rounded-full transition-all duration-300 text-sm sm:text-base;
+  }
+
+  .btn-white {
+    @apply inline-flex items-center justify-center bg-white text-purple hover:bg-gray-100 font-bold py-3 px-6 sm:px-8 rounded-full shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 text-sm sm:text-base;
+  }
+
+  .btn-white-outline {
+    @apply inline-flex items-center justify-center border-2 border-white/80 hover:border-white text-white hover:bg-white/10 font-semibold py-3 px-6 sm:px-8 rounded-full transition-all duration-300 text-sm sm:text-base;
+  }
+
+  /* Design System Standardized Cards */
+  .card-base {
+    @apply bg-white rounded-2xl border border-gray-100 p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-300;
+  }
+
+  .card-feature {
+    @apply bg-white rounded-2xl border border-purple/15 p-6 sm:p-8 shadow-sm hover:shadow-xl hover:border-purple/30 transition-all duration-300 hover:-translate-y-1;
+  }
+
+  /* Design System Form Inputs */
+  .form-input-base {
+    @apply w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 text-sm focus:ring-2 focus:ring-purple focus:border-transparent outline-none transition-all bg-white;
+  }
+
+  .form-label-base {
+    @apply block text-sm font-semibold text-gray-700 mb-1.5;
   }
 }
 
 @layer utilities {
   .font-pt-serif-regular {
     font-family: "PT Serif", serif;
-    font-weight: 400;
-    font-style: normal;
   }
 
   .font-fraunces-slab {
     font-family: "Fraunces", serif;
     font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
-    font-variation-settings:
-      "SOFT" 0,
-      "WONK" 0;
   }
 
   .font-work-sans-slab {
     font-family: "Work Sans", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
   }
 
   .font-handjet-slab {
     font-family: "Handjet", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
-    font-variation-settings:
-      "ELGR" 1,
-      "ELSH" 2;
   }
 }

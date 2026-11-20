@@ -459,7 +459,7 @@ const Home: React.FC = () => {
                             <p className="text-lg md:text-xl lg:text-2xl text-gray-600 mb-8">
                                 You could be the next. Join our network of esteemed medical professionals.
                             </p>
-                            <Link to='/contact' className="bg-purple hover:bg-lavender text-white font-bold py-2 px-4 md:py-3 md:px-6 rounded-lg transition duration-300 ease-in-out transform hover:scale-105">
+                            <Link to='/contact' className="bg-purple hover:bg-lightpurple text-white font-bold py-2.5 px-6 md:py-3 md:px-8 rounded-full shadow-md transition duration-300 ease-in-out transform hover:scale-105 inline-block">
                                 Join Our Network
                             </Link>
                         </div>
@@ -469,7 +469,7 @@ const Home: React.FC = () => {
                  {/* Overview section */}
                 <motion.section
                     id="overview"
-                    className="flex flex-col items-center mt-50 md:mt-20">
+                    className="flex flex-col items-center mt-20 lg:mt-24">
                     <h2 className="text-5xl lg:text-6xl font-semibold text-center font-fraunces-slab mb-12">Our Mission</h2>
 
                     <motion.div className="grid grid-cols-1 lg:grid-cols-1 items-start px-4 md:px-6 lg:px-8 lg:mt-32">
@@ -484,7 +484,7 @@ const Home: React.FC = () => {
                         >
                             <motion.div className="text-center mb-12">
                                 <h2 className="text-2xl font-bold mb-6">Driven by a rich history of expertise and a relentless pursuit of excellence</h2>
-                                <button onClick={() => navigate('/about-us')} className="text-white text-lg font-semibold rounded-[40px] bg-black py-2 px-6 shadow-md">
+                                <button onClick={() => navigate('/about-us')} className="text-white text-base sm:text-lg font-semibold rounded-full bg-purple hover:bg-lightpurple py-3 px-8 shadow-md transition-all duration-300">
                                     LEARN MORE
                                 </button>
 
@@ -1031,71 +1031,72 @@ const Home: React.FC = () => {
                                             transition={{ duration: 0.6, ease: "easeOut" }}
                                         >
 
-                                            <h3 className="text-3xl font-bold mb-8 text-center lg:text-left mt-8 lg:mt-0">Consult for Digital Therapy</h3>
+                                            <h3 className="text-2xl sm:text-3xl font-bold font-fraunces-slab text-purple mb-6 text-center lg:text-left mt-8 lg:mt-0">Consult for Digital Therapy</h3>
 
-                                            <form onSubmit={handleSubmit} className="space-y-6">
-                                                <motion.div className="mb-8">
-                                                    <label htmlFor="name" className="block text-oxford-blue text-sm font-semibold mb-2">Name </label>
+                                            <form onSubmit={handleSubmit} className="space-y-4">
+                                                <div>
+                                                    <label htmlFor="name" className="block text-gray-700 text-sm font-semibold mb-1.5">Name</label>
                                                     <input
                                                         type="text"
                                                         name="name"
                                                         id="name"
                                                         required
                                                         placeholder="Type Name"
-                                                        className="border-b bg-peacher  border-platinum py-2 text-lg w-full p-4 rounded-lg"
+                                                        className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 text-sm focus:ring-2 focus:ring-purple focus:border-transparent outline-none bg-white transition-all shadow-sm"
                                                     />
-                                                </motion.div>
+                                                </div>
 
-                                                <motion.div className="mb-8">
-                                                    <label htmlFor="phone" className="block text-oxford-blue text-sm font-semibold mb-2">Phone</label>
+                                                <div>
+                                                    <label htmlFor="phone" className="block text-gray-700 text-sm font-semibold mb-1.5">Phone</label>
                                                     <input
                                                         type="tel"
                                                         name="phone"
                                                         id="phone"
                                                         placeholder="Type Phone Number"
-                                                        className="border-b  bg-peacher  border-platinum py-2 text-lg w-full p-4 rounded-lg"
+                                                        className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 text-sm focus:ring-2 focus:ring-purple focus:border-transparent outline-none bg-white transition-all shadow-sm"
                                                     />
-                                                </motion.div>
+                                                </div>
 
-                                                <motion.div className="mb-8">
-                                                    <label htmlFor="email" className="block text-oxford-blue text-sm font-semibold mb-2">Email Address </label>
+                                                <div>
+                                                    <label htmlFor="email" className="block text-gray-700 text-sm font-semibold mb-1.5">Email Address</label>
                                                     <input
                                                         type="email"
                                                         name="email"
                                                         id="email"
                                                         required
                                                         placeholder="Type Email Address"
-                                                        className="border-b bg-peacher border-platinum py-2 text-lg w-full p-4 rounded-lg"
+                                                        className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 text-sm focus:ring-2 focus:ring-purple focus:border-transparent outline-none bg-white transition-all shadow-sm"
                                                     />
                                                     <ValidationError prefix="Email" field="email" errors={state.errors} />
-                                                </motion.div>
-                                                <motion.div className="mb-8">
-                                                    <label htmlFor="date" className="block text-oxford-blue text-sm font-semibold mb-2">Date</label>
+                                                </div>
+                                                <div>
+                                                    <label htmlFor="date" className="block text-gray-700 text-sm font-semibold mb-1.5">Date</label>
                                                     <input
                                                         type="date"
                                                         name="date"
                                                         id="date"
                                                         required
                                                         placeholder="Select Date"
-                                                        className="border-b bg-peacher border-platinum py-2 text-lg w-full p-4 rounded-lg"
+                                                        className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 text-sm focus:ring-2 focus:ring-purple focus:border-transparent outline-none bg-white transition-all shadow-sm"
                                                     />
                                                     <ValidationError prefix="Date" field="date" errors={state.errors} />
-                                                </motion.div>
+                                                </div>
 
-                                                <motion.div className="mb-8">
-                                                    <label htmlFor="message" className="block text-oxford-blue text-sm font-semibold mb-2">How can I help You?</label>
+                                                <div>
+                                                    <label htmlFor="message" className="block text-gray-700 text-sm font-semibold mb-1.5">How can I help You?</label>
                                                     <textarea
                                                         name="message"
                                                         id="message"
                                                         placeholder="Type Description"
                                                         required
-                                                        className="border-b bg-peacher border-platinum py-2 text-lg w-full max-h-72 min-h-24 h-24 resize-vertical p-4 rounded-lg"
+                                                        rows={3}
+                                                        className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 text-sm focus:ring-2 focus:ring-purple focus:border-transparent outline-none bg-white transition-all shadow-sm resize-none"
                                                     ></textarea>
-                                                </motion.div>
+                                                </div>
 
                                                 <button
                                                     type="submit"
-                                                    className="w-full bg-purple text-white font-semibold py-3 px-6 rounded-md hover:text-black/90 hover:bg-lavender transition duration-300 ease-in-out transform hover:scale-105"
+                                                    className="w-full bg-purple text-white font-semibold py-3.5 px-6 rounded-full hover:bg-lightpurple shadow-md transition duration-300 ease-in-out"
                                                 >
                                                     Schedule Appointment
                                                 </button>

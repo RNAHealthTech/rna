@@ -216,38 +216,25 @@ const Services: React.FC = () => {
             `}</script>
             </Helmet>
 
-            <div className="bg-verylight min-h-screen">
-                <div className="absolute h-48 inset-0 bg-purple z-0 bg-opacity-0" />
-
+            <div className="bg-verylight min-h-screen font-work-sans">
                 <motion.header
-                    className="bg-gradient-to-r from-purple to-lightpurple text-white py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden"
+                    className="bg-gradient-to-br from-purple via-purple to-purple-dark text-white pt-32 pb-16 px-4 sm:px-6 lg:px-8 text-center relative shadow-sm"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    transition={{ duration: 1 }}
+                    transition={{ duration: 0.8 }}
                 >
-                    <motion.div
-                        className="absolute inset-0 z-0"
-                        style={{
-                            backgroundImage: "url('/api/placeholder/1200/800')",
-                            backgroundSize: 'cover',
-                            backgroundPosition: 'center',
-                        }}
-                        initial={{ scale: 1.1 }}
-                        animate={{ scale: 1 }}
-                        transition={{ duration: 10, repeat: Infinity, repeatType: 'reverse' }}
-                    />
-                    <div className="max-w-7xl mx-auto text-center relative z-10">
+                    <div className="max-w-4xl mx-auto text-center relative z-10">
                         <motion.h1
-                            className="text-4xl sm:text-5xl lg:text-6xl font-fraunces-slab font-bold mb-4 shadow-text"
-                            initial={{ y: -50, opacity: 0 }}
+                            className="text-4xl sm:text-5xl lg:text-6xl font-fraunces-slab font-bold mb-4 text-white"
+                            initial={{ y: -30, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.5 }}
                         >
                             Revolutionize Your Healthcare Services
                         </motion.h1>
                         <motion.p
-                            className="text-xl sm:text-2xl font-work-sans-slab max-w-3xl mx-auto"
-                            initial={{ y: 50, opacity: 0 }}
+                            className="text-lg sm:text-xl font-work-sans text-white/90 max-w-2xl mx-auto"
+                            initial={{ y: 30, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.5, delay: 0.2 }}
                         >
@@ -277,18 +264,18 @@ const Services: React.FC = () => {
                         {services.map((service, index) => (
                             <motion.div
                                 key={service.name}
-                                className="bg-white rounded-lg shadow-lg overflow-hidden"
+                                className="bg-white rounded-2xl shadow-sm hover:shadow-xl border border-purple/15 overflow-hidden transition-all duration-300 flex flex-col justify-between"
                                 initial={{ opacity: 0, y: 50 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                                whileHover={{ scale: 1.05 }}
+                                whileHover={{ y: -4 }}
                             >
                                 <div className="p-6">
-                                    <div className="flex items-center justify-center w-16 h-16 bg-purple rounded-full mb-4 text-white">
+                                    <div className="flex items-center justify-center w-14 h-14 bg-purple/10 text-purple rounded-2xl mb-5">
                                         {service.icon}
                                     </div>
-                                    <h3 className="text-2xl font-fraunces-slab font-bold mb-2">{service.name}</h3>
-                                    <p className="text-gray-600 font-work-sans-slab">{service.description}</p>
+                                    <h3 className="text-xl sm:text-2xl font-fraunces-slab font-bold mb-3 text-purple">{service.name}</h3>
+                                    <p className="text-gray-600 font-work-sans text-sm sm:text-base leading-relaxed">{service.description}</p>
                                     {service.name === 'Digital AI' && (
                                         <div className="mt-4 pt-3 border-t border-gray-100">
                                             <Link
@@ -318,14 +305,14 @@ const Services: React.FC = () => {
                                 <h3 className="text-2xl font-bold font-fraunces-slab text-gray-900 mb-1">
                                     ChatGPT Business Presence & Digital AI Services
                                 </h3>
-                                <p className="text-gray-600 font-work-sans-slab text-sm max-w-2xl">
+                                <p className="text-gray-600 font-work-sans text-sm max-w-2xl">
                                     Google search was the beginning. Digital AI is the next frontier. Establish official ChatGPT business claiming, entity schema, and healthcare AI discovery with RNA HealthTech.
                                 </p>
                             </div>
                         </div>
                         <Link
                             to="/digital-ai"
-                            className="shrink-0 bg-purple hover:bg-lightpurple text-white font-semibold px-6 py-3 rounded-[40px] text-sm shadow-md transition-all duration-300 hover:scale-105 flex items-center space-x-2"
+                            className="shrink-0 bg-purple hover:bg-lightpurple text-white font-semibold px-6 py-3 rounded-full text-sm shadow-md transition-all duration-300 hover:scale-105 flex items-center space-x-2"
                         >
                             <span>Explore Digital AI</span>
                             <ArrowRight className="w-4 h-4" />
@@ -345,21 +332,21 @@ const Services: React.FC = () => {
                                 <h3 className="text-2xl font-bold font-fraunces-slab text-gray-900 mb-1">
                                     100% NMC-Compliant Healthcare Marketing
                                 </h3>
-                                <p className="text-gray-600 font-work-sans-slab text-sm max-w-2xl">
+                                <p className="text-gray-600 font-work-sans text-sm max-w-2xl">
                                     Protect your medical license with ethical healthcare branding. Zero misleading claims, strictly vetted clinical content, and no prohibited patient testimonials.
                                 </p>
                             </div>
                         </div>
                         <a
                             href="/nmc-guidelines"
-                            className="shrink-0 bg-purple hover:bg-lightpurple text-white font-semibold px-6 py-3 rounded-[40px] text-sm shadow-md transition-all duration-300 hover:scale-105"
+                            className="shrink-0 bg-purple hover:bg-lightpurple text-white font-semibold px-6 py-3 rounded-full text-sm shadow-md transition-all duration-300 hover:scale-105"
                         >
                             Explore NMC Guidelines
                         </a>
                     </div>
                 </main>
 
-                <section className="bg-lavender py-16 px-4 sm:px-6 lg:px-8">
+                <section className="bg-lavender/40 py-16 px-4 sm:px-6 lg:px-8">
                     <div className="max-w-7xl mx-auto text-center">
                         <motion.h2
                             className="text-3xl sm:text-4xl font-fraunces-slab font-bold mb-8 text-purple"
@@ -370,14 +357,14 @@ const Services: React.FC = () => {
                             The RNA HealthTech Advantage
                         </motion.h2>
                         <motion.p
-                            className="text-xl font-work-sans-slab mb-12 max-w-3xl mx-auto"
+                            className="text-lg sm:text-xl font-work-sans text-gray-700 mb-12 max-w-3xl mx-auto"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: 0.2 }}
                         >
                             We don't just offer services; we deliver results. Our team of healthcare marketing experts understands the unique challenges and opportunities in your field. Here's why leading healthcare providers choose us:
                         </motion.p>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
                             {[
                                 { value: '1+ week', label: 'Rapid Strategy Implementation' },
                                 { value: '20+', label: 'Cutting-Edge Technologies' },
@@ -386,14 +373,14 @@ const Services: React.FC = () => {
                             ].map((stat, index) => (
                                 <motion.div
                                     key={stat.label}
-                                    className="bg-white rounded-lg shadow-lg p-6"
+                                    className="bg-white rounded-2xl shadow-sm border border-purple/15 p-6 sm:p-8"
                                     initial={{ opacity: 0, scale: 0.9 }}
                                     animate={{ opacity: 1, scale: 1 }}
                                     transition={{ duration: 0.5, delay: index * 0.1 }}
-                                    whileHover={{ scale: 1.05 }}
+                                    whileHover={{ y: -4 }}
                                 >
-                                    <div className="text-3xl font-fraunces-slab font-bold text-purple mb-2">{stat.value}</div>
-                                    <div className="text-gray-600 font-work-sans-slab">{stat.label}</div>
+                                    <div className="text-3xl sm:text-4xl font-fraunces-slab font-bold text-purple mb-2">{stat.value}</div>
+                                    <div className="text-gray-600 font-work-sans text-sm sm:text-base">{stat.label}</div>
                                 </motion.div>
                             ))}
                         </div>
@@ -451,7 +438,7 @@ const Services: React.FC = () => {
                         </p>
                         <motion.a
                             href="/contact"
-                            className="inline-block bg-white text-purple px-8 py-3 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors shadow-lg"
+                            className="inline-block bg-white text-purple px-8 py-3.5 rounded-full font-semibold text-base sm:text-lg hover:bg-gray-100 transition-colors shadow-lg"
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                         >

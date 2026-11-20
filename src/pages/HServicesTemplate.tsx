@@ -90,12 +90,9 @@ const HServiceTemplate: React.FC<HServiceTemplateProps> = ({ serviceId }) => {
               </p>
               
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                {/* <button className="bg-white text-purple px-8 py-4 rounded-lg font-semibold hover:bg-grey transition-colors duration-300 shadow-lg">
-                  Get Started Today
-                </button> */}
                 <button
                 onClick={openModal}
-                className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition-colors duration-300">
+                className="border-2 border-white text-white px-8 py-3.5 rounded-full font-semibold hover:bg-white/10 transition-colors duration-300 shadow-sm">
                   Schedule Demo
                 </button>
               </div>
@@ -120,16 +117,16 @@ const HServiceTemplate: React.FC<HServiceTemplateProps> = ({ serviceId }) => {
             
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
               {service.keyFeatures.map((feature, index) => (
-                <div key={index} className="group bg-verylight hover:bg-lightpurple transition-colors duration-300 rounded-xl p-6 border border-lavender">
+                <div key={index} className="group bg-white hover:bg-verylight transition-all duration-300 rounded-2xl p-6 border border-purple/15 shadow-sm hover:shadow-md">
                   <div className="flex items-start">
-                    <div className="bg-purple/10 group-hover:bg-purple/20 p-3 rounded-lg mr-4 transition-colors duration-300">
+                    <div className="bg-purple/10 group-hover:bg-purple/20 p-3 rounded-2xl mr-4 transition-colors duration-300">
                       <Zap className="h-6 w-6 text-purple" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-black mb-2 group-hover:text-purple transition-colors duration-300">
+                      <h3 className="font-semibold text-gray-900 mb-2 group-hover:text-purple transition-colors duration-300">
                         {feature.split(':')[0] || feature.split('-')[0] || feature.substring(0, 30)}
                       </h3>
-                      <p className="text-sm text-black/70 leading-relaxed">
+                      <p className="text-sm text-gray-600 leading-relaxed">
                         {feature}
                       </p>
                     </div>
@@ -156,16 +153,16 @@ const HServiceTemplate: React.FC<HServiceTemplateProps> = ({ serviceId }) => {
             
             <div className="grid md:grid-cols-2 gap-8">
               {service.benefits.map((benefit, index) => (
-                <div key={index} className="bg-white rounded-xl p-6 lg:p-8 shadow-sm border border-lavender hover:shadow-md transition-shadow duration-300">
+                <div key={index} className="bg-white rounded-2xl p-6 lg:p-8 shadow-sm border border-purple/15 hover:shadow-md transition-shadow duration-300">
                   <div className="flex items-start">
-                    <div className="bg-purple/10 p-3 rounded-lg mr-4">
+                    <div className="bg-purple/10 p-3 rounded-2xl mr-4">
                       <TrendingUp className="h-6 w-6 text-purple" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-black mb-3 text-lg">
+                      <h3 className="font-semibold text-gray-900 mb-3 text-lg font-fraunces-slab">
                         {benefit.split(' by ')[0] || benefit.split(' through ')[0] || benefit.substring(0, 50)}
                       </h3>
-                      <p className="text-black/70 leading-relaxed">
+                      <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
                         {benefit}
                       </p>
                     </div>
@@ -291,13 +288,13 @@ const HServiceTemplate: React.FC<HServiceTemplateProps> = ({ serviceId }) => {
                   description: 'Continuous monitoring and support to maximize your return on investment'
                 }
               ].map((item, index) => (
-                <div key={index} className="flex flex-col md:flex-row items-start md:items-center bg-verylight rounded-xl p-6 lg:p-8 border border-lavender">
-                  <div className="bg-purple text-white w-16 h-16 rounded-full flex items-center justify-center font-bold text-xl mb-4 md:mb-0 md:mr-6">
+                <div key={index} className="flex flex-col md:flex-row items-start md:items-center bg-white rounded-2xl p-6 lg:p-8 border border-purple/15 shadow-sm">
+                  <div className="bg-purple text-white w-14 h-14 rounded-full flex items-center justify-center font-bold text-lg mb-4 md:mb-0 md:mr-6 shrink-0 shadow-sm">
                     {item.step}
                   </div>
                   <div className="flex-1">
-                    <h3 className="font-semibold text-xl text-black mb-2">{item.title}</h3>
-                    <p className="text-black/70 leading-relaxed">{item.description}</p>
+                    <h3 className="font-semibold text-lg sm:text-xl text-gray-900 mb-2 font-fraunces-slab">{item.title}</h3>
+                    <p className="text-gray-600 leading-relaxed text-sm sm:text-base">{item.description}</p>
                   </div>
                 </div>
               ))}
@@ -310,13 +307,13 @@ const HServiceTemplate: React.FC<HServiceTemplateProps> = ({ serviceId }) => {
       <section className="py-16 lg:py-20 bg-gradient-to-r from-purple to-purple/90">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center text-white">
-            <h2 className="text-3xl sm:text-4xl font-bold font-pt-serif mb-6">
+            <h2 className="text-3xl sm:text-4xl font-bold font-fraunces-slab mb-6">
               Ready to Transform Your Healthcare Practice?
             </h2>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <button
-            className="bg-white text-purple px-8 py-4 rounded-lg font-semibold hover:bg-grey transition-colors duration-300 shadow-lg"
-            onClick={openModal}  
+                className="bg-white text-purple px-8 py-3.5 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-300 shadow-md"
+                onClick={openModal}  
               >
                 Get Free Consultation
               </button>

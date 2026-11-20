@@ -51,7 +51,7 @@ const WebsiteCarousel: React.FC<WebsiteCarouselProps> = ({ websites }) => {
           href={websites[currentIndex].liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full sm:w-auto px-6 py-3 bg-white text-purple-600 font-semibold rounded-full hover:bg-purple-100 transition-colors duration-300 text-center"
+          className="w-full sm:w-auto px-8 py-3.5 bg-white text-purple font-semibold rounded-full hover:bg-gray-100 shadow-lg transition-colors duration-300 text-center text-sm sm:text-base"
         >
           Live Website
         </a>
