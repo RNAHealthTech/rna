@@ -67,7 +67,7 @@ const services: Service[] = [
         ),
     },
     {
-        name: 'Digital AI',
+        name: 'AI Marketing',
         description: 'Empower your healthcare practice with smart AI automation, intelligent patient engagement, virtual assistants, and next-generation digital healthcare solutions.',
         icon: (
             <Bot className="h-8 w-8" />
@@ -276,13 +276,13 @@ const Services: React.FC = () => {
                                     </div>
                                     <h3 className="text-xl sm:text-2xl font-fraunces-slab font-bold mb-3 text-purple">{service.name}</h3>
                                     <p className="text-gray-600 font-work-sans text-sm sm:text-base leading-relaxed">{service.description}</p>
-                                    {service.name === 'Digital AI' && (
+                                    {service.name === 'AI Marketing' && (
                                         <div className="mt-4 pt-3 border-t border-gray-100">
                                             <Link
-                                                to="/digital-ai"
+                                                to="/ai-marketing"
                                                 className="inline-flex items-center space-x-1.5 text-purple font-semibold text-sm hover:underline"
                                             >
-                                                <span>Explore Digital AI Services</span>
+                                                <span>Explore AI Marketing Services</span>
                                                 <ArrowRight className="w-4 h-4" />
                                             </Link>
                                         </div>
@@ -292,7 +292,7 @@ const Services: React.FC = () => {
                         ))}
                     </div>
 
-                    {/* Digital AI Spotlight Banner */}
+                    {/* AI Marketing Spotlight Banner */}
                     <div className="mt-16 bg-gradient-to-r from-purple/15 via-lavender/40 to-purple/15 border border-purple/30 rounded-3xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-md relative overflow-hidden">
                         <div className="flex items-start space-x-4">
                             <div className="w-12 h-12 rounded-2xl bg-purple text-white flex items-center justify-center shrink-0 mt-1">
@@ -300,21 +300,21 @@ const Services: React.FC = () => {
                             </div>
                             <div>
                                 <span className="inline-block bg-purple/15 text-purple text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2">
-                                    Latest Offering • Digital AI Frontier
+                                    Latest Offering • AI Marketing Frontier
                                 </span>
                                 <h3 className="text-2xl font-bold font-fraunces-slab text-gray-900 mb-1">
-                                    ChatGPT Business Presence & Digital AI Services
+                                    ChatGPT Business Presence & AI Marketing Services
                                 </h3>
                                 <p className="text-gray-600 font-work-sans text-sm max-w-2xl">
-                                    Google search was the beginning. Digital AI is the next frontier. Establish official ChatGPT business claiming, entity schema, and healthcare AI discovery with RNA HealthTech.
+                                    Google search was the beginning. AI Marketing is the next frontier. Establish official ChatGPT business claiming, entity schema, and healthcare AI discovery with RNA HealthTech.
                                 </p>
                             </div>
                         </div>
                         <Link
-                            to="/digital-ai"
+                            to="/ai-marketing"
                             className="shrink-0 bg-purple hover:bg-lightpurple text-white font-semibold px-6 py-3 rounded-full text-sm shadow-md transition-all duration-300 hover:scale-105 flex items-center space-x-2"
                         >
-                            <span>Explore Digital AI</span>
+                            <span>Explore AI Marketing</span>
                             <ArrowRight className="w-4 h-4" />
                         </Link>
                     </div>

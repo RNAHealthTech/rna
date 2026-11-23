@@ -112,7 +112,7 @@ const Home: React.FC = () => {
         "SEO",
         "Social Media Management",
         "Content Writing",
-        "Digital AI",
+        "AI Marketing",
         "RNA Health Tech"
     ]
 
@@ -180,7 +180,7 @@ const Home: React.FC = () => {
             image: "/images/website.jpg",
         },
         {
-            title: "Digital AI",
+            title: "AI Marketing",
             image: "/images/marketing.jpg",
         },
 
@@ -607,9 +607,9 @@ const Home: React.FC = () => {
                     </motion.div>
                 </motion.section>
 
-                {/* Digital AI & ChatGPT Business Presence Section */}
+                {/* AI Marketing & ChatGPT Business Presence Section */}
                 <motion.section
-                    id="digital-ai"
+                    id="ai-marketing"
                     className="py-16 lg:py-24 max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8"
                     initial={{ opacity: 0, y: 50 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -625,7 +625,7 @@ const Home: React.FC = () => {
                         <div className="text-center max-w-3xl mx-auto mb-12 relative z-10">
                             <div className="inline-flex items-center space-x-2 bg-purple/10 border border-purple/20 px-4 py-1.5 rounded-full text-purple font-semibold text-xs sm:text-sm mb-4">
                                 <Sparkles className="w-4 h-4 text-purple" />
-                                <span>Latest Offering • Digital AI Frontier</span>
+                                <span>Latest Offering • AI Marketing Frontier</span>
                             </div>
 
                             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-fraunces-slab text-gray-900 mb-4 leading-tight">
@@ -804,7 +804,7 @@ const Home: React.FC = () => {
                         <div className="bg-gradient-to-r from-purple via-lightpurple to-purple text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 relative z-10 shadow-lg">
                             <div>
                                 <h3 className="text-xl sm:text-2xl font-bold font-fraunces-slab mb-1">
-                                    Make Your Healthcare Brand Ready for Digital AI.
+                                    Make Your Healthcare Brand Ready for AI Marketing.
                                 </h3>
                                 <p className="text-xs sm:text-sm text-white/90 font-work-sans-slab">
                                     Don't just build a website. Build a digital identity that is ready for the future of search.
@@ -818,10 +818,10 @@ const Home: React.FC = () => {
                                     Enquire Now
                                 </button>
                                 <button
-                                    onClick={() => navigate('/digital-ai')}
+                                    onClick={() => navigate('/ai-marketing')}
                                     className="border border-white/80 hover:border-white text-white font-semibold px-5 py-2.5 rounded-[40px] text-sm transition-all duration-300"
                                 >
-                                    View Full Digital AI Services ↗
+                                    View Full AI Marketing Services ↗
                                 </button>
                             </div>
                         </div>

@@ -221,10 +221,10 @@ const Header: React.FC = () => {
                                 Our Work & Projects
                             </NavLink>
                             <NavLink
-                                to="/digital-ai"
-                                onClick={(e) => { e.preventDefault(); navigate('/digital-ai'); setIsMenuOpen(false); }}
+                                to="/ai-marketing"
+                                onClick={(e) => { e.preventDefault(); navigate('/ai-marketing'); setIsMenuOpen(false); }}
                             >
-                                Digital AI
+                                AI Marketing
                             </NavLink>
                             <NavLink
                                 to="/healthtech-services-best-healthtech-company-in-delhi-ncr"

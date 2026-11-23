@@ -192,24 +192,24 @@ const AiDiscovery: React.FC = () => {
   return (
     <>
       <Helmet>
-        <title>ChatGPT Business Presence & Digital AI Services | RNA HealthTech</title>
+        <title>ChatGPT Business Presence & AI Marketing Services | RNA HealthTech</title>
         <meta
           name="description"
-          content="Your next patient may find you on ChatGPT. Establish official ChatGPT business presence, schema entity optimisation, and healthcare digital AI discovery with RNA HealthTech."
+          content="Your next patient may find you on ChatGPT. Establish official ChatGPT business presence, schema entity optimisation, and healthcare AI marketing discovery with RNA HealthTech."
         />
         <meta
           name="keywords"
-          content="chatgpt business presence, digital ai optimisation, healthcare ai search, digital marketing for doctors, generative engine optimisation, medical entity schema, rna healthtech"
+          content="chatgpt business presence, ai marketing optimisation, healthcare ai search, digital marketing for doctors, generative engine optimisation, medical entity schema, rna healthtech"
         />
-        <link rel="canonical" href="https://rnahealthtech.com/digital-ai" />
+        <link rel="canonical" href="https://rnahealthtech.com/ai-marketing" />
 
         {/* Open Graph Tags */}
-        <meta property="og:title" content="ChatGPT Business Presence & Digital AI | RNA HealthTech" />
+        <meta property="og:title" content="ChatGPT Business Presence & AI Marketing | RNA HealthTech" />
         <meta
           property="og:description"
           content="Google search was the beginning. AI discovery is the next frontier. Make your healthcare practice ready for AI-powered discovery."
         />
-        <meta property="og:url" content="https://rnahealthtech.com/digital-ai" />
+        <meta property="og:url" content="https://rnahealthtech.com/ai-marketing" />
         <meta property="og:type" content="website" />
 
         {/* Schema */}
@@ -217,14 +217,14 @@ const AiDiscovery: React.FC = () => {
           {
             "@context": "https://schema.org",
             "@type": "Service",
-            "name": "ChatGPT Business Presence & Digital AI Optimisation",
+            "name": "ChatGPT Business Presence & AI Marketing Optimisation",
             "provider": {
               "@type": "Organization",
               "name": "RNA HealthTech",
               "url": "https://rnahealthtech.com"
             },
             "description": "Comprehensive healthcare AI search optimisation, ChatGPT business claiming, schema markup, and medical entity verification.",
-            "serviceType": "Healthcare Digital AI and Generative Engine Optimisation",
+            "serviceType": "Healthcare AI Marketing and Generative Engine Optimisation",
             "areaServed": {
               "@type": "Country",
               "name": "India"
@@ -249,7 +249,7 @@ const AiDiscovery: React.FC = () => {
               className="inline-flex items-center space-x-2 bg-white/90 backdrop-blur-md border border-purple/30 px-5 py-2 rounded-full text-purple font-semibold text-xs sm:text-sm shadow-sm mb-6"
             >
               <Sparkles className="w-4 h-4 text-purple animate-pulse" />
-              <span>Next-Generation Digital AI Healthcare Discovery</span>
+              <span>Next-Generation AI Healthcare Marketing & Discovery</span>
             </motion.div>
 
             {/* Main Headline */}
@@ -294,7 +294,7 @@ const AiDiscovery: React.FC = () => {
                 href="#services"
                 className="w-full sm:w-auto bg-white hover:bg-gray-50 border border-purple/30 text-purple font-semibold py-3.5 px-8 rounded-full shadow-sm hover:shadow transition-all duration-300 text-base"
               >
-                Explore Digital AI Services
+                Explore AI Marketing Services
               </a>
             </motion.div>
 
@@ -396,7 +396,7 @@ const AiDiscovery: React.FC = () => {
                 Core Service Capabilities
               </span>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-fraunces-slab text-gray-900 mt-4 mb-4">
-                Our Digital AI Healthcare Services
+                Our AI Marketing Healthcare Services
               </h2>
               <p className="text-gray-600 text-base sm:text-lg">
                 Engineered to establish your clinical authority, claim verified brand profiles, and optimize your healthcare entities for conversational AI engines.
@@ -474,7 +474,7 @@ const AiDiscovery: React.FC = () => {
                 Tailored for Healthcare
               </span>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-fraunces-slab text-gray-900 mt-4 mb-4">
-                Who Needs Digital AI Optimisation?
+                Who Needs AI Marketing Optimisation?
               </h2>
               <p className="text-gray-600 text-base sm:text-lg">
                 From solo clinical consultants to national hospital networks, our framework is designed for every tier of the modern medical ecosystem.
@@ -643,7 +643,7 @@ const AiDiscovery: React.FC = () => {
                 </span>
 
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-fraunces-slab tracking-tight mb-6 leading-tight">
-                  Make Your Healthcare Brand Ready for Digital AI.
+                  Make Your Healthcare Brand Ready for AI Marketing.
                 </h2>
 
                 <p className="text-lg sm:text-xl text-white/90 font-work-sans-slab mb-10 leading-relaxed">

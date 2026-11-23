@@ -44,6 +44,7 @@ const App: React.FC = () => {
           <Route path='/projects/:id' element={<ProjectDetailPage />} />
           <Route path='/package-builder' element={<TypeformFlow />} />
           <Route path='/services' element={<Services />} />
+          <Route path='/ai-marketing' element={<AiDiscovery />} />
           <Route path='/digital-ai' element={<AiDiscovery />} />
           <Route path='/ai-discovery' element={<AiDiscovery />} />
           <Route path='/chatgpt-business-presence' element={<AiDiscovery />} />
