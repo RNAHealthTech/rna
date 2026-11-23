@@ -366,14 +366,14 @@ const Home: React.FC = () => {
       }
     `}</script>
             </Helmet>
-            <main className="flex-grow px-4 py-8 sm:px-6 md:px-8 lg:px-12">
-                <motion.div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-purple to-purple/80 rounded-br-[50%] z-0"></motion.div>
-                <motion.section id="landing" className="mb-12  max-w-screen-xl mx-auto overflow-x-hidden">
+            <main className="flex-grow px-4 py-8 sm:px-6 md:px-8 lg:px-12 relative overflow-hidden">
+                <motion.div className="absolute top-0 left-0 w-full h-[850px] bg-gradient-to-br from-purple via-purple to-purple/85 rounded-br-[40%] z-0 pointer-events-none"></motion.div>
+                <motion.section id="landing" className="mb-12 max-w-screen-xl mx-auto overflow-x-hidden relative z-10">
                     <LandingCarousel />
                 </motion.section>
 
                 <motion.div
-                    className="w-full bg-gradient-to-br from-gray-100/50 to-gray-200/100 backdrop-blur-md mb-12 rounded-t-[40px] p-6 sm:p-8 lg:p-12 z-10 mt-18 shadow-lg"
+                    className="w-full max-w-7xl mx-auto bg-white/95 backdrop-blur-md border border-purple/15 rounded-3xl p-6 sm:p-10 lg:p-14 shadow-xl z-10 mt-16 sm:mt-24 mb-16 relative"
                     initial={{ opacity: 0, y: 50 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.3 }}
@@ -381,9 +381,9 @@ const Home: React.FC = () => {
                 >
                     <div className="max-w-7xl mx-auto">
                         <motion.div
-                            className="flex flex-col lg:flex-row lg:items-start lg:space-x-12"
+                            className="flex flex-col lg:flex-row lg:items-center lg:space-x-12"
                         >
-                            <motion.div className="w-full lg:w-1/3 mb-8 lg:mb-0 mt-2 lg:mt-12 space-y-4 text-center flex items-center justify-center">
+                            <motion.div className="w-full lg:w-1/3 mb-8 lg:mb-0 space-y-4 text-center flex items-center justify-center bg-purple/5 border border-purple/10 rounded-2xl p-6 sm:p-8">
                                 <AnimatedText />
                             </motion.div>
                             <motion.div
@@ -392,8 +392,8 @@ const Home: React.FC = () => {
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.5, duration: 0.8 }}
                             >
-                                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-fraunces-slab text-purple-600 mb-6">About RNA HealthTech</h2>
-                                <div className="text-gray-700 max-w-3xl text-sm sm:text-base lg:text-lg space-y-6">
+                                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-fraunces-slab font-bold text-purple mb-6">About RNA HealthTech</h2>
+                                <div className="text-gray-700 max-w-3xl text-sm sm:text-base lg:text-lg space-y-5 font-work-sans leading-relaxed">
                                     <p className="leading-relaxed">
                                         RNA HealthTech combines the skills of tech wizards with the experience of seasoned healthcare professionals. We tailor strategies to manage your online reputation with the nuance and understanding it deserves.
                                     </p>
@@ -411,24 +411,24 @@ const Home: React.FC = () => {
 
                 <motion.section
                     id="portfolio"
-                    className="flex flex-col items-center mt-20"
+                    className="flex flex-col items-center mt-16 sm:mt-24 mb-16"
                 >
-                    <h2 className="text-5xl lg:text-6xl font-semibold text-center font-fraunces-slab mb-12">Portfolio</h2>
-                    <motion.div className="flex justify-center w-full px-4 md:px-6 lg:px-8 lg:mt-32">
-                        <motion.div className="w-full max-w-4xl bg-gray-100 rounded-[20px] md:rounded-[60px] lg:rounded-[80px] relative overflow-hidden shadow-md">
-                            <motion.div className="py-12 space-y-8 text-center px-6 lg:px-12">
-                                <h3 className="text-3xl lg:text-4xl font-bold text-gray-800">Design. Dazzle. Deliver</h3>
-                                <p className="text-lg lg:text-xl text-gray-600 leading-relaxed">
+                    <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-center font-fraunces-slab text-purple mb-8 sm:mb-12">Portfolio</h2>
+                    <motion.div className="flex justify-center w-full px-4 md:px-6 lg:px-8">
+                        <motion.div className="w-full max-w-4xl bg-white border border-purple/15 rounded-3xl shadow-xl relative overflow-hidden p-8 sm:p-12 lg:p-16 text-center">
+                            <motion.div className="space-y-6 text-center">
+                                <h3 className="text-3xl lg:text-4xl font-bold font-fraunces-slab text-gray-900">Design. Dazzle. Deliver</h3>
+                                <p className="text-lg lg:text-xl text-purple font-semibold font-work-sans">
                                     We think different.
                                 </p>
-                                <p className="text-lg lg:text-xl text-gray-600 leading-relaxed">
+                                <p className="text-base sm:text-lg lg:text-xl text-gray-600 font-work-sans leading-relaxed">
                                     At RNA HealthTech, dedicated medical marketing professionals work with a three-dimensional approach so that you rise above the crowd.
                                 </p>
-                                <p className="text-lg lg:text-xl text-gray-700 leading-relaxed">
+                                <p className="text-base sm:text-lg lg:text-xl text-gray-700 font-work-sans leading-relaxed">
                                     Our solutions have helped prolific hospitals, expert surgeons and experienced doctors in winning the trust of thousands of patients. The custom strategies not only educate and impress but ensure an attractive return on investment.
                                 </p>
                                 <motion.button
-                                    className="mt-6 px-8 py-4 border border-r border-solid border-purple text-lg lg:text-xl font-semibold text-zinc-800 rounded-full hover:bg-purple hover:text-white transition duration-300 shadow-xl"
+                                    className="mt-6 px-8 py-3.5 bg-purple text-white hover:bg-lightpurple text-base sm:text-lg font-semibold rounded-full shadow-md hover:shadow-xl transition duration-300 ease-in-out"
                                     whileHover={{ scale: 1.05 }}
                                     whileTap={{ scale: 0.95 }}
                                     onClick={() => navigate("/projects")}
@@ -443,7 +443,7 @@ const Home: React.FC = () => {
 
 
 
-                <motion.div className="container mx-auto px-4 mt-[10vh] md:mt-40 mb-10 md:mb-28">
+                <motion.div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 md:mt-24 mb-16 md:mb-24">
 
                     <div className="md:hidden">
                         <ResponsiveImageCarousel items={imageCarousel} />
@@ -451,15 +451,15 @@ const Home: React.FC = () => {
                     <div className="hidden md:block">
                         <DesktopImageCarousel items={imageCarousel} autoChangeInterval={3000} />
                     </div>
-                    <motion.div className="mt-24 mb-24">
-                        <div className="text-center">
-                            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-gray-800">
+                    <motion.div className="mt-16 sm:mt-20">
+                        <div className="text-center max-w-4xl mx-auto">
+                            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold font-fraunces-slab mb-4 text-gray-900">
                                 Our Clients Are Some of the Most Prominent Doctors of the Nation
                             </h2>
-                            <p className="text-lg md:text-xl lg:text-2xl text-gray-600 mb-8">
+                            <p className="text-base sm:text-lg lg:text-xl text-gray-600 font-work-sans mb-8 max-w-3xl mx-auto leading-relaxed">
                                 You could be the next. Join our network of esteemed medical professionals.
                             </p>
-                            <Link to='/contact' className="bg-purple hover:bg-lightpurple text-white font-bold py-2.5 px-6 md:py-3 md:px-8 rounded-full shadow-md transition duration-300 ease-in-out transform hover:scale-105 inline-block">
+                            <Link to='/contact' className="bg-purple hover:bg-lightpurple text-white font-bold py-3 px-8 rounded-full shadow-md hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 inline-block text-base">
                                 Join Our Network
                             </Link>
                         </div>
@@ -469,27 +469,27 @@ const Home: React.FC = () => {
                  {/* Overview section */}
                 <motion.section
                     id="overview"
-                    className="flex flex-col items-center mt-20 lg:mt-24">
-                    <h2 className="text-5xl lg:text-6xl font-semibold text-center font-fraunces-slab mb-12">Our Mission</h2>
+                    className="flex flex-col items-center mt-16 sm:mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                    <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-center font-fraunces-slab text-purple mb-8 sm:mb-12">Our Mission</h2>
 
-                    <motion.div className="grid grid-cols-1 lg:grid-cols-1 items-start px-4 md:px-6 lg:px-8 lg:mt-32">
+                    <motion.div className="w-full max-w-4xl mx-auto">
 
 
                         <motion.div
-                            className="lg:col-span-1 mt-12 lg:mt-0 lg:mr-24 flex flex-col h-full"
+                            className="flex flex-col h-full"
                             initial={{ opacity: 0, y: 50 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.3 }}
                             transition={{ duration: 0.6, ease: "easeOut" }}
                         >
-                            <motion.div className="text-center mb-12">
-                                <h2 className="text-2xl font-bold mb-6">Driven by a rich history of expertise and a relentless pursuit of excellence</h2>
-                                <button onClick={() => navigate('/about-us')} className="text-white text-base sm:text-lg font-semibold rounded-full bg-purple hover:bg-lightpurple py-3 px-8 shadow-md transition-all duration-300">
+                            <motion.div className="text-center mb-10">
+                                <h2 className="text-xl sm:text-2xl font-bold font-fraunces-slab text-gray-900 mb-6 leading-snug">Driven by a rich history of expertise and a relentless pursuit of excellence</h2>
+                                <button onClick={() => navigate('/about-us')} className="text-white text-base sm:text-lg font-semibold rounded-full bg-purple hover:bg-lightpurple py-3 px-8 shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
                                     LEARN MORE
                                 </button>
 
                             </motion.div>
-                            <motion.div className="mt-auto space-y-6">
+                            <motion.div className="mt-auto space-y-4">
                                 {items.map((item, index) => (
                                     <DropdownItem key={index} title={item.title} content={item.content} />
                                 ))}
@@ -506,13 +506,13 @@ const Home: React.FC = () => {
 
                 <motion.section
                     id="services"
-                    className="px-6 py-20 lg:py-28 relative overflow-hidden z-10"
+                    className="px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative overflow-hidden z-10 max-w-7xl mx-auto w-full"
                     initial={{ opacity: 0, y: 50 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.3 }}
                     transition={{ duration: 0.6, ease: "easeOut" }}
                 >
-                    <h2 className="text-5xl lg:text-6xl font-semibold text-center font-fraunces-slab">Our Services</h2>
+                    <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-center font-fraunces-slab text-purple mb-8">Our Services</h2>
 
                     {/* TextCarousel positioned as a background  */}
                     <motion.div className="text-purple text-2xl absolute top-0 left-0 right-0 bottom-0 flex items-center">
@@ -545,50 +545,48 @@ const Home: React.FC = () => {
 
                 <motion.section
                     id="mission"
-                    className="flex flex-col items-center justify-center">
-                    <motion.div className="bg-white text-black p-12 flex flex-col md:flex-row">
+                    className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-16 sm:my-24 w-full">
+                    <motion.div className="bg-white border border-purple/15 rounded-3xl p-6 sm:p-10 lg:p-14 shadow-xl flex flex-col lg:flex-row gap-8 lg:gap-12 items-center">
 
                         <motion.div
-
-                            className="w-full md:w-1/2 pr-0 lg:pr-12 mb-12 md:mb-0"
+                            className="w-full lg:w-1/2"
                             initial={{ opacity: 0, y: 50 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: false, amount: 0.3 }}
                             transition={{ duration: 0.6, ease: "easeOut" }}
                         >
-                            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-fraunces-slab text-gray-900 mb-6 leading-tight">
                                 Empowering the Future of Digital Health
-                                <span className="text-gray-400"> with Innovative Solutions</span>
-                            </h1>
-                            <p className="text-lg md:text-xl mb-8">
+                                <span className="text-purple"> with Innovative Solutions</span>
+                            </h2>
+                            <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-work-sans mb-8">
                                 At RNA HealthTech, our mission is to revolutionize the digital health landscape by bridging the gap between cutting-edge medical innovations and their target audience. We are dedicated to creating impactful, compliant, and user-centric digital experiences that accelerate the growth and adoption of transformative health tech solutions.
                             </p>
 
-                            <motion.div className="grid grid-cols-2 gap-8 mt-16">
+                            <motion.div className="grid grid-cols-2 gap-4 sm:gap-6 mt-8">
                                 <motion.div
                                     onClick={() => handleGifNavigation(0)}
-                                    className="cursor-pointer"
+                                    className="bg-purple/5 hover:bg-purple/10 border border-purple/10 rounded-2xl p-4 sm:p-5 transition-all duration-200 cursor-pointer"
                                 >
-
-                                    <h2 className="text-4xl md:text-6xl font-bold">1+ week</h2>
-                                    <p className="text-lg md:text-xl mt-2">Fast Prototyping</p>
+                                    <h3 className="text-3xl sm:text-4xl font-bold font-fraunces-slab text-purple">1+ week</h3>
+                                    <p className="text-xs sm:text-sm font-semibold text-gray-700 mt-1">Fast Prototyping</p>
                                 </motion.div>
                                 <motion.div
                                     onClick={() => handleGifNavigation(1)}
-                                    className="cursor-pointer"
+                                    className="bg-purple/5 hover:bg-purple/10 border border-purple/10 rounded-2xl p-4 sm:p-5 transition-all duration-200 cursor-pointer"
                                 >
-                                    <h2 className="text-4xl md:text-6xl font-bold">20+</h2>
-                                    <p className="text-lg md:text-xl mt-2">Technologies Used In Services</p>
+                                    <h3 className="text-3xl sm:text-4xl font-bold font-fraunces-slab text-purple">20+</h3>
+                                    <p className="text-xs sm:text-sm font-semibold text-gray-700 mt-1">Technologies Used In Services</p>
                                 </motion.div>
                                 <motion.div onClick={() => handleGifNavigation(2)}
-                                    className="cursor-pointer">
-                                    <h2 className="text-4xl md:text-6xl font-bold">99%</h2>
-                                    <p className="text-lg md:text-xl mt-2">Accuracy Rate in Generating Targets</p>
+                                    className="bg-purple/5 hover:bg-purple/10 border border-purple/10 rounded-2xl p-4 sm:p-5 transition-all duration-200 cursor-pointer">
+                                    <h3 className="text-3xl sm:text-4xl font-bold font-fraunces-slab text-purple">99%</h3>
+                                    <p className="text-xs sm:text-sm font-semibold text-gray-700 mt-1">Accuracy Rate in Generating Targets</p>
                                 </motion.div>
                                 <motion.div onClick={() => handleGifNavigation(3)}
-                                    className="cursor-pointer">
-                                    <h2 className="text-4xl md:text-6xl font-bold">N+</h2>
-                                    <p className="text-lg md:text-xl mt-2">Growing Satisfied Customers</p>
+                                    className="bg-purple/5 hover:bg-purple/10 border border-purple/10 rounded-2xl p-4 sm:p-5 transition-all duration-200 cursor-pointer">
+                                    <h3 className="text-3xl sm:text-4xl font-bold font-fraunces-slab text-purple">N+</h3>
+                                    <p className="text-xs sm:text-sm font-semibold text-gray-700 mt-1">Growing Satisfied Customers</p>
                                 </motion.div>
                             </motion.div>
 
@@ -596,9 +594,9 @@ const Home: React.FC = () => {
 
                         {/* right side content */}
 
-                        <motion.div className="w-full md:w-1/2 relative px-4 md:px-0">
-                            <motion.div className="relative w-full h-[400px] md:h-[600px]">
-                                <motion.div className="h-full flex items-center justify-center">
+                        <motion.div className="w-full lg:w-1/2 relative">
+                            <motion.div className="relative w-full h-[360px] sm:h-[450px] lg:h-[520px] bg-purple/5 border border-purple/10 rounded-2xl p-4 flex items-center justify-center">
+                                <motion.div className="h-full w-full flex items-center justify-center">
                                     {renderCard(gifs[currentGifIndex], currentGifIndex)}
                                 </motion.div>
                             </motion.div>
@@ -996,33 +994,29 @@ const Home: React.FC = () => {
 
 
                 <motion.section id="contact"
-                    className="flex flex-col items-center text-center py-20  lg:mt-14"
-
+                    className="flex flex-col items-center text-center py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full"
                 >
+                    <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold font-fraunces-slab text-purple mb-8 sm:mb-12">Contact Us</h2>
 
-                    <h2 className="text-5xl lg:text-6xl font-semibold font-fraunces-slab ">Contact Us</h2>
-
-                    <motion.div className="container mx-auto px-4 mt-20 lg:mt-28 p-6 rounded-[30px] bg-lavender/50">
-                        <motion.div
-
-                            className="max-w-6xl mx-auto">
-                            <motion.div className="flex flex-col lg:flex-row items-center">
-                                {/* Image section */}
-                                <motion.div className="w-full h-5/6 lg:w-1/2 lg:pl-8 mb-8 mt-12 lg:mt-0 lg:mb-0 order-2">
-                                    <img
-                                        src="/images/contact.gif"
-                                        alt="Doctor consultation"
-                                        className="w-full h-full object-cover rounded-xl"
-                                    />
-                                </motion.div>
+                    <motion.div className="w-full p-6 sm:p-10 lg:p-12 rounded-3xl bg-gradient-to-br from-purple/10 via-white to-lavender/30 border border-purple/20 shadow-xl">
+                        <motion.div className="max-w-6xl mx-auto">
+                            <motion.div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
                                 {/* Form section */}
                                 <motion.div
-                                    className="w-full lg:w-1/2 lg:pr-8 order-1"
+                                    className="w-full lg:w-1/2 text-left bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-purple/15 order-1"
                                 >
                                     {state.succeeded ? (
-                                        <h3 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 lg:mb-8 text-center lg:text-left mt-4 sm:mt-6 lg:mt-0 px-4 lg:px-0">
-                                            Your Form has been sent successfully!
-                                        </h3>
+                                        <div className="py-12 text-center">
+                                            <div className="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                                                ✓
+                                            </div>
+                                            <h3 className="text-2xl font-fraunces-slab font-bold text-purple mb-2">
+                                                Your Form has been sent successfully!
+                                            </h3>
+                                            <p className="text-gray-600 font-work-sans text-sm">
+                                                Thank you for reaching out. Our team will get back to you shortly.
+                                            </p>
+                                        </div>
                                     ) : (
                                         <motion.div
                                             initial={{ opacity: 0, y: 50 }}
@@ -1031,7 +1025,7 @@ const Home: React.FC = () => {
                                             transition={{ duration: 0.6, ease: "easeOut" }}
                                         >
 
-                                            <h3 className="text-2xl sm:text-3xl font-bold font-fraunces-slab text-purple mb-6 text-center lg:text-left mt-8 lg:mt-0">Consult for Digital Therapy</h3>
+                                            <h3 className="text-2xl sm:text-3xl font-bold font-fraunces-slab text-purple mb-6">Consult for Digital Therapy</h3>
 
                                             <form onSubmit={handleSubmit} className="space-y-4">
                                                 <div>
@@ -1105,6 +1099,16 @@ const Home: React.FC = () => {
                                         </motion.div>)}
                                 </motion.div>
 
+                                {/* Image section */}
+                                <motion.div className="w-full lg:w-1/2 flex items-center justify-center order-2">
+                                    <div className="w-full h-full max-h-[520px] rounded-2xl overflow-hidden border border-purple/15 shadow-sm bg-white p-2">
+                                        <img
+                                            src="/images/contact.gif"
+                                            alt="Doctor consultation"
+                                            className="w-full h-full object-cover rounded-xl"
+                                        />
+                                    </div>
+                                </motion.div>
 
                             </motion.div>
                         </motion.div>

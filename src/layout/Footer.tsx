@@ -63,10 +63,11 @@ const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2.5">
               <li><FooterLink href="/">Home</FooterLink></li>
-              <li><FooterLink href="/services">Services</FooterLink></li>
-              <li><FooterLink href="/ai-marketing">AI Marketing</FooterLink></li>
-              <li><FooterLink href="/nmc-guidelines">NMC Guidelines</FooterLink></li>
               <li><FooterLink href="/about-us">About Us</FooterLink></li>
+              <li><FooterLink href="/projects">Our Work & Projects</FooterLink></li>
+              <li><FooterLink href="/ai-marketing">AI Marketing</FooterLink></li>
+              <li><FooterLink href="/services">Services</FooterLink></li>
+              <li><FooterLink href="/nmc-guidelines">NMC Guidelines</FooterLink></li>
               <li><FooterLink href="/contact">Contact</FooterLink></li>
             </ul>
           </div>

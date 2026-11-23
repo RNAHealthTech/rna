@@ -268,10 +268,10 @@ const ProjectsPage: React.FC = () => {
       }
     `}</script>
             </Helmet>
-    <main className="flex-grow">
+    <main className="flex-grow bg-gray-50">
       <WebsiteCarousel websites={websites} />
       <section className='min-h-screen'>
-        <h1 className='text-center text-5xl md:text-7xl mt-10 text-purple font-fraunces-slab'>Our Projects</h1>
+        <h1 className='text-center text-4xl sm:text-5xl md:text-6xl font-bold text-purple font-fraunces-slab tracking-tight py-10 sm:py-16'>Our Projects</h1>
         <ProjectsShowcase />
       </section>
     </main>

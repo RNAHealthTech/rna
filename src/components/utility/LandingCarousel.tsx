@@ -160,20 +160,20 @@ const LandingCarousel: React.FC = () => {
         swipeScrollTolerance={50}
       >
         {slides.map((slide, index) => (
-          <div key={index} className="relative h-[800px] lg:h-[800px]">
-            <Parallax strength={500} className='h-full'>
-              <div className="absolute inset-0 bg-purple bg-opacity-50" />
-              <div className="absolute inset-0 flex flex-col items-center justify-center p-4 sm:p-8 md:p-12 mt-96 lg:mt-60">
-                <div className="w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center">
+          <div key={index} className="relative min-h-[680px] sm:min-h-[750px] lg:h-[800px]">
+            <Parallax strength={500} className="h-full">
+              <div className="absolute inset-0 bg-purple/60 backdrop-blur-[2px]" />
+              <div className="relative z-10 flex flex-col items-center justify-center p-4 sm:p-8 md:p-12 pt-28 sm:pt-32 lg:pt-24 min-h-[680px] sm:min-h-[750px] lg:h-[800px]">
+                <div className="w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
 
                   <motion.div
-                    className="text-white text-center lg:text-left w-full lg:w-1/2 mb-8 lg:mb-0"
+                    className="text-white text-center lg:text-left w-full lg:w-1/2"
                     initial={{ opacity: 0, x: -50 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
                   >
                     <motion.h2
-                      className="font-fraunces-slab text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 shadow-text"
+                      className="font-fraunces-slab text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 tracking-tight drop-shadow-sm"
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 0.5 }}
@@ -181,7 +181,7 @@ const LandingCarousel: React.FC = () => {
                       {slide.title}
                     </motion.h2>
                     <motion.p
-                      className="font-work-sans-slab text-lg sm:text-xl md:text-2xl mb-4"
+                      className="font-work-sans text-base sm:text-lg md:text-xl lg:text-2xl mb-4 text-white/90 leading-relaxed max-w-2xl mx-auto lg:mx-0"
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 0.7 }}
@@ -189,7 +189,7 @@ const LandingCarousel: React.FC = () => {
                       {slide.description}
                     </motion.p>
                     <motion.div
-                      className="text-xl sm:text-2xl md:text-3xl font-bold mb-6"
+                      className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold mb-6 font-fraunces-slab"
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 0.9 }}
@@ -200,31 +200,35 @@ const LandingCarousel: React.FC = () => {
                         className="text-lavender min-w-[200px]"
                       />
                     </motion.div>
-                    <motion.div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-4">
+                    <motion.div className="mt-6 flex flex-wrap justify-center lg:justify-start gap-4">
                       {contactIcons.map((item, i) => (
                         <motion.a
                           key={i}
                           href={item.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex items-center justify-center w-14 h-14 bg-white rounded-full transition duration-300 ease-in-out transform hover:scale-110 hover:shadow-lg"
+                          className="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full transition duration-300 ease-in-out transform hover:scale-110 shadow-md hover:shadow-xl"
                           style={{ backgroundColor: item.color }}
                           whileHover={{ scale: 1.1 }}
                           whileTap={{ scale: 0.95 }}
                         >
-                          <item.icon className="w-8 h-8 text-white" />
+                          <item.icon className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
                           <span className="sr-only">{item.label}</span>
                         </motion.a>
                       ))}
                     </motion.div>
                   </motion.div>
                   <motion.div
-                    className="w-full lg:w-1/2 mt-8 lg:mt-0"
+                    className="w-full lg:w-1/2 flex items-center justify-center"
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.8 }}
                   >
-                    <img src={slide.image2} alt={slide.title} className="max-w-full h-auto rounded-lg mx-auto" />
+                    <img
+                      src={slide.image2}
+                      alt={slide.title}
+                      className="max-w-[260px] sm:max-w-sm md:max-w-md lg:max-w-lg h-auto rounded-2xl mx-auto drop-shadow-2xl object-contain"
+                    />
                   </motion.div>
                 </div>
               </div>

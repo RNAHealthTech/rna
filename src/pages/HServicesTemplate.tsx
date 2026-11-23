@@ -67,7 +67,7 @@ const HServiceTemplate: React.FC<HServiceTemplateProps> = ({ serviceId }) => {
   return (
     <div className="min-h-screen bg-white font-work-sans-slab">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-purple via-purple/90 to-purple/80 text-white py-16 lg:py-24">
+      <section className="bg-gradient-to-br from-purple via-purple/90 to-purple/80 text-white pt-28 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-8">
